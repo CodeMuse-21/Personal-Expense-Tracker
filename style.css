@@ -1,0 +1,23 @@
+/* General Body */
+body {
+    background-color: #f8f9fa;
+}
+
+/* Card Styling */
+.card {
+    border-radius: 1rem;
+}
+
+/* Summary Box Styling */
+.summary-box {
+    background-color: #e9ecef;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+
+/* List Item Styling */
+.list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
